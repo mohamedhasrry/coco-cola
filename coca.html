@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coco cola</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@11.2.6/swiper-bundle.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+    <div class="circle"></div>
+    <header>
+        <a href="#"><img src="logo.png" class="logo"></a>
+        <div class="toggle" onclick="toggleMenu()"></div>
+        <ul class="navigation">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">what's New</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </header>
+    <div class="content">
+        <div class="textbox">
+            <h2>Taste The Feelings</h2>
+            <p>Collect your favorite memories and let Coke’s Memory Maker turn them into a personalized video for your crew.</p>
+            <a href="#">Learn more</a>
+        </div>
+        <div class="imgBox">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="cocacola1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="cocacola2.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="cocacola3.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="cocacola4.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="cocacola5.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="cocacola6.png" />
+                  </div>
+                </div>
+              </div>
+        </div>
+    </div>
+    <ul class="sci">
+        <li><a href="#"><img src="facebook.png"></a></li>
+        <li><a href="#"><img src="twitter.png"></a></li>
+        <li><a href="#"><img src="instagram.png"></a></li>
+    </ul>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+          effect: "coverflow",
+          grabCursor: true,
+          centeredSlides: true,
+          slidesPerView: "auto",
+          coverflowEffect: {
+            rotate: 0,
+            stretch: 0,
+            depth: 200,
+            modifier: 1,
+            slideShadows: true,
+          },
+          pagination: {
+            el: ".swiper-pagination",
+          },
+          loop: true,
+        });
+
+        function toggleMenu(){
+            const menuToggle = document.querySelector('.toggle');
+            const navigation = document.querySelector('.navigations')
+            menuToggle.classList.toggle('active')
+            navigation.classList.toggle('active')
+        }
+      </script>
+</body>
+</html>
